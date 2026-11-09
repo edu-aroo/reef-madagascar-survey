@@ -31,7 +31,7 @@ const SURVEY = {
   "organizer": "Fondation pour les Aires Protégées et la Biodiversité de Madagascar (FAPBM), en collaboration avec l’Institut Halieutique et des Sciences Marines (IH.SM) – Université de Toliara",
   "contactName": "José Randrianandrasana",
   "contactEmail": "jossarobidy@gmail.com",
-  "deadline": "15 Novembre",
+  "deadline": "20 Novembre 2026",
   "estimatedTime": "30 à 60 min",
   "appsScriptUrl": "https://script.google.com/macros/s/AKfycbyKsRpeax7ynQ0Se_KWogSS6DxGVfVYGn3qTedyzvxdXunhCZp6PR839pnk9-FMvYCi/exec",
   "logos": [
